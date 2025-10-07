@@ -1,8 +1,14 @@
 \documentclass{article}
 \usepackage{graphicx}
+% \bibliographystyle{plain}  % bib style
+% \bibliography{references}
 
-\title{0xparc Research Privacy Preserving AI}
-\author{Volodymyr Borshch, Isabel Faulds, Isis Martinez, Abtin Olaee,\\ Jeremie Park, Vincent Pangilinan, Aroonrassamee Wongkeaitaroon}
+\title{Proven Encrypted Inferences}
+\author{
+    Volodymyr Borshch, Dash Fryer, Isabel Faulds, Isis Martinez,\\ Jeremie Park, Vincent Pangilinan, Aroonrassamee Wongkeaitaroon, Yan Zhang\\
+     {\small\textit{0xParc, San Jose State University}}
+     }
+
 \date{December 2025}
 
 \begin{document}
@@ -10,22 +16,73 @@
 \maketitle
 
 \section{Abstract}
+We assess the ability to generate proofs for encrypted data. The user supplies encrypted data. While the service generates a response it also creates a proof of its operations.
 
 \section{Introduction}
 
+
+\section{Related Works}
+Proofs for matrix multiplication have been assessed in these works.
+
+
 \section{Programmable Cryptography}
 
-\subsection{Current Industry Usage}
+\subsection{Encryption Scheme}
+CKKS, leverages the Ring Learning with Errors problem. 
 
-\section{Encrypted Transformer Layers}
+\subsection{Multi Party Computation}
+We allow for a maximum of 30 MB of data transfer per inference to constrain io requirements for the client.
+
+\subsection{Homomorphic Encryption}
+We allow for a maximum of 30 MB of data transfer per inference to constrain io requirements for the client.
+
+\section{Private Inference Generation}
+Our work does minimal changes on existing proposed model architecture while emphasizing best practices. This allows us to efficiently test proof generation.
+
+\subsection{Encoder Transformer Model}
+BERT-Tiny is an Encoder only model that can be used for classification.
+
+\subsection{Linearization of Operators}
+
+\subsubsection{Softmax}
+
+\subsubsection{ReLU}
+
+\subsubsection{LayerNorm}
+
+\subsection{(Optional) Hardware Parallelization}
+Our work had a 42x speedup due to our optimizing calculations for hardware.
+
+\section{Proofs of Private Inference}
+
+\subsection{Matrix Multiplication}
+We leverage Frievald's algorithm for matrix multiplication.
+
+\subsection{Activation Functions}
+\subsubsection{Softmax}
+
+\subsubsection{ReLU}
+
+\subsubsection{LayerNorm}
+
+\subsection{Fitting Within a zk Proof}
+
+\section{Results}
+Our system was able to generate a proof for an inference using this much time and memory.
+
+\section{Experiments}
+
+\subsection{Complaint System}
+We simulate how this could support analyzing private complaints against colleagues in organizations.
 
 \section{Implications}
 
-\subsection{Industry Statistics}
+\subsection{Current Industry Usage}
+
+\subsection{Legal Industry}
 
 \section{Conclusion}
-
-\section{Acknowledgements}
+We show how proofs can be created on small language model outputs for encrypted data.
 
 \section{References}
 
