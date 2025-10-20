@@ -16,52 +16,45 @@
 \maketitle
 
 \section{Abstract}
-We assess the ability to generate proofs for encrypted data. The user supplies encrypted data. While the service generates a response it also creates a proof of its operations.
+In current private inference systems language and vision models can generate outputs to encrypted inputs. Using probabilistic verificaiton methods we assess the ability to generate zero knowledge proofs proving model computations within inference generation. During inference the servcice also generates a proof of its operations.
 
 \section{Introduction}
 
+The main challenges in generating proofs for encrypted data inferences include the computational cost and lack of viable methods.
 
 \section{Related Works}
-Proofs for matrix multiplication have been assessed in these works.
 
+Proofs for matrix multiplication have been assessed in these works.
 
 \section{Programmable Cryptography}
 
-\subsection{Encryption Scheme}
-CKKS, leverages the Ring Learning with Errors problem. 
-
-\subsection{Multi Party Computation}
-We allow for a maximum of 30 MB of data transfer per inference to constrain io requirements for the client.
-
 \subsection{Homomorphic Encryption}
-We allow for a maximum of 30 MB of data transfer per inference to constrain io requirements for the client.
 
-\section{Private Inference Generation}
-Our work does minimal changes on existing proposed model architecture while emphasizing best practices. This allows us to efficiently test proof generation.
+\section{Private Inference Architecture}
 
 \subsection{Encoder Transformer Model}
 BERT-Tiny is an Encoder only model that can be used for classification.
 
-\subsection{Linearization of Operators}
-
 \subsubsection{Softmax}
+We use the square and normalize method for softmax approximation and use a low degree polynomial for the exponential function.
 
 \subsubsection{ReLU}
+We use a Chebyshev's polynomial for estimating ReLU.
 
 \subsubsection{LayerNorm}
 
-\subsection{(Optional) Hardware Parallelization}
-Our work had a 42x speedup due to our optimizing calculations for hardware.
-
 \section{Proofs of Private Inference}
+We test individual layers execution using privacy preserving methods while generating verification of outputs.
 
 \subsection{Matrix Multiplication}
 We leverage Frievald's algorithm for matrix multiplication.
 
 \subsection{Activation Functions}
+
 \subsubsection{Softmax}
 
 \subsubsection{ReLU}
+We select a vector from the input tensor for a layer and calculate the expected output and its dot product. After the layer computation we then choose the same vector and compare its dot product. This confirms the computation with a error.
 
 \subsubsection{LayerNorm}
 
@@ -72,14 +65,6 @@ Our system was able to generate a proof for an inference using this much time an
 
 \section{Experiments}
 
-\subsection{Complaint System}
-We simulate how this could support analyzing private complaints against colleagues in organizations.
-
-\section{Implications}
-
-\subsection{Current Industry Usage}
-
-\subsection{Legal Industry}
 
 \section{Conclusion}
 We show how proofs can be created on small language model outputs for encrypted data.
