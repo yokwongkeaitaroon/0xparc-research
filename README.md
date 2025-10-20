@@ -1,8 +1,10 @@
-# Compiled Research for 0xParc
+# Verifiable Secure Computation Research for 0xParc
+
+Fall 2025 Research on verifying nonlinear operations in privacy preserving inferences and data leakage in zero knowledge proofs.
 
 ### Contributors
 
-- Volodymyr Borshch, Dash Fryer, Isabel Faulds, Isis Martinez, Abtin Olaee, Jeremie Park, Vincent Pangilinan, Aroonrassamee Wongkeaitaroon, Yan Zhang
+- Dr. Dash Fryer, Dr. Yan Zhang, Volodymyr Borshch, Isabel Faulds, Isis Martinez, Jeremie Park, Vincent Pangilinan, Aroonrassamee Wongkeaitaroon
 
 ### Editing tex
 
