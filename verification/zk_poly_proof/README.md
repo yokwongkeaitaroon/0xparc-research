@@ -31,12 +31,13 @@ Variables that are 'witnesses' , private , set by prover
 
 - $x$
 - $x^2$
+- $y$
 
 ##### Instance Variables
 
 Hard coded except for public input
 
-- $y$
+- $1$
 - $c_1$
 - $c_2$
 - $c_3$
@@ -47,11 +48,19 @@ $x^2 = x \cdot x$
 $y = c_1 + c_2 \cdot x + c_3 \cdot x^2$
 
 - Coefficients are hardcoded in circuit/code
-- Public input is declared in main constraint
+- $y$ and $x$ are hidden values
 
 ##### Witness Vectors
 
-$[x,x^2]$
+$[x,x^2,y]$
 
 - accumulates private variables to satisfy constraints during execution
 - no other variables / copies
+
+##### R1CS Instance
+
+- Implemented with a public input wire of "1" to use as a constant
+- 3 matrices: left, right, output
+  - use row indexes to denote constraints
+  - multiple pushes to a matrix, index denote a linear combination ie $a + b + c$
+  - left, right matrix pushes denote an element wise product

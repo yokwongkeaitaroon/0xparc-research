@@ -5,3 +5,4 @@ edition = "2024"
 
 [dependencies]
 spartan = { path = "../Spartan", features = ["multicore"] }
+curve25519-dalek = "4"  
