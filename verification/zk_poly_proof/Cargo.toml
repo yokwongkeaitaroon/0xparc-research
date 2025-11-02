@@ -1,0 +1,8 @@
+[package]
+name = "zk_poly_proof"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+spartan = { path = "../Spartan", features = ["multicore"] }
+curve25519-dalek = "4"  
