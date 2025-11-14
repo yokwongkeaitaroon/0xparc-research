@@ -232,4 +232,3 @@ If using a constant term use the constant wire for col
 
 }
 
-
